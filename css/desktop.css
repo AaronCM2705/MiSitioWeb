@@ -1,0 +1,8 @@
+section#global {
+    grid-template-columns: 20% 1fr 25%;
+}
+
+section.derecha {
+    grid-column: auto;
+    height: 100%;
+}

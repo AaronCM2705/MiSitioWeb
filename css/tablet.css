@@ -1,0 +1,41 @@
+header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+
+section.marca {
+    width: auto;
+    justify-content: flex-start;
+}
+
+section.marca figure {
+    display: flex;
+}
+
+header nav {
+    flex-direction: row;
+    width: auto;
+    gap: 25px;
+}
+
+header button {
+    width: auto;
+    padding: 10px 25px;
+}
+
+section#global {
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    gap: 25px;
+}
+
+section.derecha {
+    grid-column: 1 / -1;
+}
+
+footer {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 40px 50px;
+}

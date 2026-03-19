@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web</title>
+    <link rel="stylesheet" href="css/movil.css">
+    <link rel="stylesheet" href="css/tablet.css" media="screen and (min-width: 768px)">
+    <link rel="stylesheet" href="css/desktop.css" media="screen and (min-width: 1024px)">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <section class="marca">
+            <figure>
+                <img src="img/WhatsApp Image 2026-01-15 at 10.31.18 AM.jpeg" alt="Logo">
+            </figure>
+            <h1>Mi Sitio Web</h1>
+        </section>
+        
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Acerca de</a>
+            <a href="#">Contacto</a>
+        </nav>
+        <button>Registrarse</button>
+    </header>
+
+    <section id="global">
+        
+        <nav class="izquierda">
+            <h3>Menú Lateral</h3>
+            <a href="#"><i class="fa-solid fa-mobile-screen"></i> Categoría 1</a>
+            <a href="#"><i class="fa-solid fa-laptop"></i> Categoría 2</a>
+            <a href="#"><i class="fa-solid fa-palette"></i> Categoría 3</a>
+            <a href="#"><i class="fa-solid fa-chart-simple"></i> Categoría 4</a>
+            <a href="#"><i class="fa-solid fa-gear"></i> Configuración</a>
+        </nav>
+
+        <article class="centro">
+            <h2>Contenido Principal</h2>
+            <h3>Responsive Web Design con Mobile First</h3>
+            <p>Este diseño adapta su estructura según el tamaño de la pantalla:</p>
+            <p><i class="fa-solid fa-mobile-screen"></i> <strong>Móvil (< 768px):</strong> Layout vertical, todo en columna</p>
+            <p><i class="fa-solid fa-tablet-screen-button"></i> <strong>Tablet (768px - 1023px):</strong> Grid 2 columnas, menú lateral + contenido/aside apilados</p>
+            <p><i class="fa-solid fa-desktop"></i> <strong>Desktop (≥ 1024px):</strong> Grid 3 columnas, todas visibles simultáneamente</p>
+            <p>Los estilos se cargan en cascada: primero móvil (base), luego tablet, finalmente desktop.</p>
+            <p>Esta estructura utiliza tres archivos CSS separados en la carpeta css/:</p>
+            <p>• <strong>movil.css</strong> - Estilos base para todos los dispositivos</p>
+            <p>• <strong>tablet.css</strong> - Estilos adicionales para tablets (≥768px)</p>
+            <p>• <strong>desktop.css</strong> - Estilos adicionales para escritorio (≥1024px)</p>
+        </article>
+
+        <section class="derecha">
+            <h3>Información Adicional</h3>
+            <p>Este es el área de contenido complementario que puede contener:</p>
+            <p>• Publicidad</p>
+            <p>• Enlaces relacionados</p>
+            <p>• Widgets</p>
+            <p>• Noticias destacadas</p>
+        </section>
+
+    </section>
+
+    <footer>
+        <section class="bloque-footer">
+            <h3>Síguenos</h3>
+            <nav class="redes">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </nav>
+        </section>
+        <section class="bloque-footer">
+            <h3>Contacto</h3>
+            <p><i class="fa-solid fa-envelope"></i> info@misitio.com</p>
+            <p><i class="fa-solid fa-phone"></i> +34 123 456 789</p>
+            <p><i class="fa-solid fa-location-dot"></i> Madrid, España</p>
+        </section>
+    </footer>
+
+</body>
+</html>
